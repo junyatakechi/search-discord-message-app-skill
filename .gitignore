@@ -6,8 +6,5 @@ __pycache__/
 *.env
 !.env.example
 
-# サーバーの一覧(実体はプロジェクトのフォルダ直下にある。スキルには .example だけを置く)
-discord-servers.json
-
 # uv が作る隔離venv(スキル配布物ではない)
 .venv/
