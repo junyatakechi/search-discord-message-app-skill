@@ -13,7 +13,7 @@ Bot を入れたサーバーが、1つでも、いくつあっても使える。
 プロジェクトのフォルダで、Claude Code では `.claude/skills/` に、Codex では `.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/search-discord-message-app-skill.git .claude/skills/search-discord-message-app-skill
+git clone https://github.com/takechi-labs/search-discord-message-app-skill.git .claude/skills/search-discord-message-app-skill
 ```
 
 ## セットアップ
